@@ -1,0 +1,72 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 740px;
+}
+
+.card {
+  border: var(--rule);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: var(--rule-light);
+  padding: 12px 20px;
+  background: var(--off-white);
+}
+
+.platformTag {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.platformBadge {
+  background: var(--black);
+  color: var(--white);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 1px;
+  padding: 2px 7px;
+}
+
+.platformName {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--gray-500);
+}
+
+.copyBtn {
+  background: none;
+  border: var(--rule-light);
+  padding: 4px 14px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-500);
+  transition: all 0.15s;
+}
+
+.copyBtn:hover {
+  border-color: var(--black);
+  color: var(--black);
+  background: var(--white);
+}
+
+.cardContent {
+  padding: 24px;
+}
+
+.contentText {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--gray-700);
+  white-space: pre-wrap;
+  font-family: var(--font-sans);
+}

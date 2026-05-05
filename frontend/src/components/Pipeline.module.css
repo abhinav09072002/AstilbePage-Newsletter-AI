@@ -1,0 +1,126 @@
+.pipeline {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 0;
+  margin-bottom: 32px;
+  border-top: var(--rule-light);
+  border-bottom: var(--rule-light);
+  opacity: 0.4;
+  transition: opacity 0.3s;
+}
+
+.running { opacity: 1; }
+
+.pipeLabel {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gray-300);
+  white-space: nowrap;
+}
+
+.steps {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.stepWrap {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px;
+  border: var(--rule-light);
+  transition: all 0.25s;
+  overflow: hidden;
+}
+
+.stepIndex {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--gray-300);
+}
+
+.stepInfo {}
+
+.stepLabel {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-500);
+  transition: color 0.25s;
+}
+
+.stepDesc {
+  font-size: 9px;
+  color: var(--gray-300);
+  margin-top: 1px;
+}
+
+.step.active {
+  border-color: var(--black);
+  background: var(--off-white);
+}
+
+.step.active .stepLabel {
+  color: var(--black);
+}
+
+.step.done {
+  border-color: var(--black);
+  background: var(--black);
+}
+
+.step.done .stepLabel {
+  color: var(--white);
+}
+
+.step.done .stepIndex,
+.step.done .stepDesc {
+  color: rgba(255,255,255,0.4);
+}
+
+.stepBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--black);
+  animation: sweep 1.2s ease-in-out infinite;
+  transform-origin: left;
+}
+
+@keyframes sweep {
+  0%   { transform: scaleX(0); transform-origin: left; }
+  49%  { transform: scaleX(1); transform-origin: left; }
+  50%  { transform: scaleX(1); transform-origin: right; }
+  100% { transform: scaleX(0); transform-origin: right; }
+}
+
+.stepDone {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: rgba(255,255,255,0.6);
+}
+
+.arrow {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--gray-300);
+  transition: color 0.25s;
+}
+
+.arrowDone { color: var(--black); }

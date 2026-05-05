@@ -1,0 +1,134 @@
+.wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border: var(--rule);
+}
+
+.block {
+  border-right: var(--rule-light);
+  border-bottom: var(--rule-light);
+}
+
+.block:nth-child(2n) { border-right: none; }
+.block:nth-last-child(-n+2) { border-bottom: none; }
+
+.blockHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 20px;
+  border-bottom: var(--rule-light);
+  background: var(--off-white);
+}
+
+.blockIndex {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--gray-300);
+}
+
+.blockTitle {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-weight: 400;
+  color: var(--black);
+}
+
+.blockContent {
+  padding: 20px;
+}
+
+.bodyText {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--gray-700);
+}
+
+.subjectLines {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subjectLine {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--gray-700);
+}
+
+.subjectIdx {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--gray-300);
+  background: var(--off-white);
+  border: var(--rule-light);
+  padding: 1px 5px;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+.nextTopics {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nextTopic {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--gray-700);
+}
+
+.topicNum {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: var(--gray-300);
+  width: 12px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.planMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.planTag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: var(--rule-light);
+  padding: 3px 10px;
+}
+
+.planTagLabel {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-300);
+}
+
+.planTagValue {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--gray-700);
+  text-transform: capitalize;
+}
+
+@media (max-width: 640px) {
+  .wrap { grid-template-columns: 1fr; }
+  .block { border-right: none; border-bottom: var(--rule-light); }
+  .block:last-child { border-bottom: none; }
+}
